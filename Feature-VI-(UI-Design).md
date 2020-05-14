@@ -1,6 +1,6 @@
 Functional Requirements;
 
-1. The user should be able to connect to the car through Bluetooth.
+1. The user should be able to connect to the car through WiFi.
 2. The user should be able to use any android device.
 
 Non-functional Requirements;
