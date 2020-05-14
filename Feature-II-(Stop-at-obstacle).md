@@ -4,6 +4,5 @@ Functional Requirements:
 
 
 Non-Functional Requirements:
-1. The car should start to slow down if it comes closer to an obstacle.
-2. The car should stop 20 centimeters before the obstacle.
-3. The car should reverse until it has reached a safe distance if it is within 15 centimeters from the obstacle.
+1. The car should stop 20 centimeters before the obstacle.
+2. The car should reverse until it has reached a safe distance if it is within 15 centimeters from the obstacle.
